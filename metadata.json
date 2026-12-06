@@ -1,0 +1,6 @@
+{
+  "name": "Northstar Fleet",
+  "description": "Enterprise fleet management dashboard for tracking vehicles, drivers, live trip routes, maintenance schedules, fuel logs, and per-vehicle billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
